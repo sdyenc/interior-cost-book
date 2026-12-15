@@ -1,0 +1,7 @@
+node_modules/
+*.json
+*.csv
+*.zip
+*.log
+.env*
+work/
